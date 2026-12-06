@@ -6,6 +6,8 @@ import './CourseCard.css';
  * Renders an individual free course item with thumbnail, category badge,
  * title, description, level/duration metadata, and a direct link to the course.
  */
+
+
 function CourseCard({ course }) {
   const {
     title,
