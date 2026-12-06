@@ -1,0 +1,38 @@
+/* ==========================================================================
+   GrowFree - Dashboard Layout Styles
+   ========================================================================== */
+
+.dashboard-app {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+  background-color: var(--bg-page);
+  position: relative;
+}
+
+/* Right-side Content Area (Offset by fixed sidebar width) */
+.dashboard-main-area {
+  margin-left: 260px;
+  width: calc(100% - 260px);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #f8fafc;
+  transition: margin-left 0.3s cubic-bezier(0.4, 0, 0.2, 1), width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Main scrollable body view */
+.dashboard-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: #f8fafc;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 900px) {
+  .dashboard-main-area {
+    margin-left: 0;
+    width: 100%;
+  }
+}

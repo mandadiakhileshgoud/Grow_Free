@@ -1,0 +1,114 @@
+/* ==========================================================================
+   DashboardHeader Component Styles
+   ========================================================================== */
+
+.dashboard-header {
+  position: sticky;
+  top: 0;
+  z-index: 90;
+  height: 70px;
+  background-color: #ffffff;
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* Mobile Hamburger Button (hidden on desktop) */
+.mobile-hamburger-btn {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  width: 38px;
+  height: 38px;
+  cursor: pointer;
+  color: var(--text-primary);
+  transition: all var(--transition-fast);
+}
+
+.mobile-hamburger-btn:hover {
+  background-color: var(--border-color);
+}
+
+.hamburger-icon {
+  width: 20px;
+  height: 20px;
+}
+
+/* Page Titles */
+.header-titles {
+  display: flex;
+  flex-direction: column;
+}
+
+.header-breadcrumb {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.header-page-title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  line-height: 1.2;
+}
+
+/* Right Status / Quick Action Pill */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.header-pill-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  background-color: #ecfdf5;
+  border: 1px solid rgba(16, 185, 129, 0.2);
+  color: #065f46;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 0.35rem 0.85rem;
+  border-radius: var(--radius-pill);
+}
+
+.pill-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: #10b981;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 900px) {
+  .dashboard-header {
+    padding: 0 1.25rem;
+  }
+
+  .mobile-hamburger-btn {
+    display: flex;
+  }
+
+  .header-page-title {
+    font-size: 1.1rem;
+  }
+
+  .header-pill-badge {
+    display: none;
+  }
+}

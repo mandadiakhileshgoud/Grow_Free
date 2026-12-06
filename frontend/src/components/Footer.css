@@ -1,0 +1,143 @@
+/* ==========================================================================
+   Footer Styles
+   ========================================================================== */
+
+.footer-section {
+  background-color: var(--bg-dark);
+  color: #f1f5f9;
+  padding: 4.5rem 0 2rem;
+  margin-top: auto;
+  border-top: 1px solid #1e293b;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 3.5rem;
+  margin-bottom: 3.5rem;
+  flex-wrap: wrap;
+}
+
+/* Brand & Tagline */
+.footer-brand-col {
+  flex: 2;
+  min-width: 280px;
+  max-width: 480px;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 800;
+  font-size: 1.45rem;
+  margin-bottom: 1.25rem;
+  user-select: none;
+}
+
+.footer-brand-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-sm);
+  background-color: rgba(16, 185, 129, 0.15);
+  color: var(--primary);
+  border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.footer-brand-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.footer-brand-name {
+  color: #ffffff;
+}
+
+.footer-highlight {
+  color: var(--primary);
+}
+
+.footer-tagline {
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: #94a3b8;
+}
+
+/* Link Columns */
+.footer-links-col {
+  flex: 1;
+  min-width: 160px;
+}
+
+.footer-col-title {
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: #ffffff;
+  margin-bottom: 1.25rem;
+}
+
+.footer-links-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.footer-link {
+  font-size: 0.9rem;
+  color: #94a3b8;
+  transition: color var(--transition-fast), padding-left var(--transition-fast);
+}
+
+.footer-link:hover {
+  color: var(--primary);
+  padding-left: 4px;
+}
+
+/* Bottom Bar */
+.footer-bottom {
+  padding-top: 2rem;
+  border-top: 1px solid #1e293b;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.footer-copyright {
+  font-size: 0.85rem;
+  color: #94a3b8;
+}
+
+.footer-note {
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 768px) {
+  .footer-section {
+    padding: 3.5rem 0 2rem;
+  }
+
+  .footer-top {
+    flex-direction: column;
+    gap: 2.25rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .footer-brand-col {
+    max-width: 100%;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
